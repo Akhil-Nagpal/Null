@@ -199,14 +199,6 @@ Watch this repository and select **Custom → Releases** to receive notification
 
 ---
 
-## License
-
-Null is proprietary software. It is free to install and use, but copying, modifying, or redistributing it is not permitted.
-
-See [LICENSE](LICENSE) for the full terms.
-
----
-
 <p align="center">
   <strong>Null — Beyond Dark. Beyond Distraction.</strong>
 </p>
