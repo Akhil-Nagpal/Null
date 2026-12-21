@@ -34,7 +34,7 @@ Ten themes. Ten different moods. One visual identity.
 Warm charcoal surfaces and a subtle muted-gold accent.
 
 <p align="center">
-  <img src="assets/screenshots/amber.png" alt="Null Amber theme preview" width="100%">
+  <img src="assets/showcase/amber.png" alt="Null Amber theme preview" width="100%">
 </p>
 
 ### Null Ash
@@ -42,7 +42,7 @@ Warm charcoal surfaces and a subtle muted-gold accent.
 A neutral dark-grey palette with silver accents. Almost no color. Just code.
 
 <p align="center">
-  <img src="assets/screenshots/ash.png" alt="Null Ash theme preview" width="100%">
+  <img src="assets/showcase/ash.png" alt="Null Ash theme preview" width="100%">
 </p>
 
 ### Null Carbon
@@ -50,7 +50,7 @@ A neutral dark-grey palette with silver accents. Almost no color. Just code.
 The deepest, most neutral base in the collection, finished with a soft peach accent.
 
 <p align="center">
-  <img src="assets/screenshots/carbon.png" alt="Null Carbon theme preview" width="100%">
+  <img src="assets/showcase/carbon.png" alt="Null Carbon theme preview" width="100%">
 </p>
 
 ### Null Emerald
@@ -58,7 +58,7 @@ The deepest, most neutral base in the collection, finished with a soft peach acc
 An earthy green-black palette with a muted green accent.
 
 <p align="center">
-  <img src="assets/screenshots/emerald.png" alt="Null Emerald theme preview" width="100%">
+  <img src="assets/showcase/emerald.png" alt="Null Emerald theme preview" width="100%">
 </p>
 
 ### Null Frost
@@ -66,7 +66,7 @@ An earthy green-black palette with a muted green accent.
 A dark blue-black foundation with an icy, near-white highlight.
 
 <p align="center">
-  <img src="assets/screenshots/frost.png" alt="Null Frost theme preview" width="100%">
+  <img src="assets/showcase/frost.png" alt="Null Frost theme preview" width="100%">
 </p>
 
 ### Null Midnight
@@ -74,7 +74,7 @@ A dark blue-black foundation with an icy, near-white highlight.
 A cool blue-grey foundation balanced by a soft sand-gold accent.
 
 <p align="center">
-  <img src="assets/screenshots/midnight.png" alt="Null Midnight theme preview" width="100%">
+  <img src="assets/showcase/midnight.png" alt="Null Midnight theme preview" width="100%">
 </p>
 
 ### Null Ocean
@@ -82,7 +82,7 @@ A cool blue-grey foundation balanced by a soft sand-gold accent.
 Deep navy surfaces paired with a cool teal-cyan highlight.
 
 <p align="center">
-  <img src="assets/screenshots/ocean.png" alt="Null Ocean theme preview" width="100%">
+  <img src="assets/showcase/ocean.png" alt="Null Ocean theme preview" width="100%">
 </p>
 
 ### Null Slate
@@ -90,7 +90,7 @@ Deep navy surfaces paired with a cool teal-cyan highlight.
 A dark blue-slate foundation with a restrained steel-blue accent.
 
 <p align="center">
-  <img src="assets/screenshots/slate.png" alt="Null Slate theme preview" width="100%">
+  <img src="assets/showcase/slate.png" alt="Null Slate theme preview" width="100%">
 </p>
 
 ### Null Tide
@@ -98,7 +98,7 @@ A dark blue-slate foundation with a restrained steel-blue accent.
 A saturated dark teal palette with a brighter aqua highlight.
 
 <p align="center">
-  <img src="assets/screenshots/tide.png" alt="Null Tide theme preview" width="100%">
+  <img src="assets/showcase/tide.png" alt="Null Tide theme preview" width="100%">
 </p>
 
 ### Null Twilight
@@ -106,7 +106,7 @@ A saturated dark teal palette with a brighter aqua highlight.
 A deep purple-black atmosphere with an orchid accent.
 
 <p align="center">
-  <img src="assets/screenshots/twilight.png" alt="Null Twilight theme preview" width="100%">
+  <img src="assets/showcase/twilight.png" alt="Null Twilight theme preview" width="100%">
 </p>
 
 ---
