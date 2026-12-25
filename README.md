@@ -2,6 +2,10 @@
 
 **Beyond Dark. Beyond Distraction.**
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Akhil-Nagpal/Null/main/assets/banner/banner.png" alt="Null: Beyond Dark. Beyond Distraction." width="100%">
+</p>
+
 Ten carefully crafted dark themes for VS Code and compatible editors. Distinct atmospheres, restrained accents, and one consistent visual language across your entire editor.
 
 <p align="center">
