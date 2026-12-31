@@ -2,7 +2,7 @@
 
 All notable changes to Null are documented in this file.
 
-## [1.0.0] - 2026-12-19
+## [1.0.0] - 2026-12-25
 
 First release.
 
