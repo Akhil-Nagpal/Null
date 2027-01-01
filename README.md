@@ -1,6 +1,12 @@
 # Null
 
-**Beyond Dark. Beyond Distraction.**
+<h2 align="center">✦ Beyond Dark. Beyond Distraction. ✦</h2>
+
+<p align="center">
+  <a href="https://marketplace.visualstudio.com/items?itemName=null-studio.null-studio"><img src="assets/buttons/vscode.png" alt="Install for VS Code" height="44"></a>
+  <a href="https://open-vsx.org/extension/null-studio/null-studio"><img src="assets/buttons/openvsx.png" alt="Install from Open VSX" height="44"></a>
+  <a href="https://github.com/Akhil-Nagpal/Null"><img src="assets/buttons/star.png" alt="Star on GitHub" height="44"></a>
+</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Akhil-Nagpal/Null/main/assets/banner/hero.png" alt="Null: Beyond Dark. Beyond Distraction." width="100%">
@@ -25,13 +31,27 @@ Null is a collection of ten dark themes built around a simple idea: **less visua
 - **One shared syntax palette.** Syntax colors remain consistent across all ten themes.
 - **The whole editor.** From the sidebar and tabs to panels, menus, Git decorations, tests, diffs, and the integrated terminal.
 - **Semantic highlighting.** Types, parameters, properties, and functions receive colors based on their meaning.
-- **Lightweight by design.** Approximately 30 KB, with no telemetry or background network requests.
+- **Lightweight by design.** No telemetry or background network requests.
 
 ---
 
 ## Themes
 
-Ten themes. Ten different moods. One visual identity.
+### Null Carbon
+
+The deepest, most neutral base in the collection, finished with a soft peach accent.
+
+<p align="center">
+  <img src="assets/showcase/carbon.png" alt="Null Carbon theme preview" width="100%">
+</p>
+
+### Null Ocean
+
+Deep navy surfaces paired with a cool teal-cyan highlight.
+
+<p align="center">
+  <img src="assets/showcase/ocean.png" alt="Null Ocean theme preview" width="100%">
+</p>
 
 ### Null Amber
 
@@ -41,20 +61,15 @@ Warm charcoal surfaces and a subtle muted-gold accent.
   <img src="assets/showcase/amber.png" alt="Null Amber theme preview" width="100%">
 </p>
 
+<details>
+<summary><strong>See the other seven themes</strong></summary>
+
 ### Null Ash
 
 A neutral dark-grey palette with silver accents. Almost no color. Just code.
 
 <p align="center">
   <img src="assets/showcase/ash.png" alt="Null Ash theme preview" width="100%">
-</p>
-
-### Null Carbon
-
-The deepest, most neutral base in the collection, finished with a soft peach accent.
-
-<p align="center">
-  <img src="assets/showcase/carbon.png" alt="Null Carbon theme preview" width="100%">
 </p>
 
 ### Null Emerald
@@ -81,14 +96,6 @@ A cool blue-grey foundation balanced by a soft sand-gold accent.
   <img src="assets/showcase/midnight.png" alt="Null Midnight theme preview" width="100%">
 </p>
 
-### Null Ocean
-
-Deep navy surfaces paired with a cool teal-cyan highlight.
-
-<p align="center">
-  <img src="assets/showcase/ocean.png" alt="Null Ocean theme preview" width="100%">
-</p>
-
 ### Null Slate
 
 A dark blue-slate foundation with a restrained steel-blue accent.
@@ -112,6 +119,26 @@ A deep purple-black atmosphere with an orchid accent.
 <p align="center">
   <img src="assets/showcase/twilight.png" alt="Null Twilight theme preview" width="100%">
 </p>
+
+</details>
+
+---
+
+## Support and feedback
+
+Null is free to install and use, and is independently developed and maintained.
+
+If you find it useful:
+
+<p>
+  <a href="https://github.com/sponsors/Akhil-Nagpal"><img src="assets/buttons/sponsor.png" alt="Sponsor Null" height="44"></a>
+</p>
+
+- **[Star the repository](https://github.com/Akhil-Nagpal/Null)** to help others discover Null.
+- **Leave a review** on the extension Marketplace.
+- **Share it** with developers who appreciate a focused workspace.
+
+Found a bug or have a suggestion? [Open an issue](https://github.com/Akhil-Nagpal/Null/issues).
 
 ---
 
@@ -145,14 +172,14 @@ Switch themes using `Ctrl + K`, then `Ctrl + T` on Windows/Linux, or `Cmd + K`, 
 ## Installation
 
 1. Open the Extensions panel in your editor.
-2. Search for **Null**.
+2. Search for **Null Studio**.
 3. Install the extension.
 4. Open the Color Theme picker.
 5. Choose your preferred Null theme.
 
 ### Supported editors
 
-Null targets VS Code and compatible editors, including Cursor, Kiro, and Antigravity. Availability and installation methods may differ between editors.
+Null targets VS Code and compatible editors, such as Cursor and VSCodium. Availability and installation methods may differ between editors.
 
 ---
 
@@ -178,22 +205,6 @@ Your editor should stay yours.
 Null has no telemetry and does not collect personal information. It makes no background network requests.
 
 The only external page Null opens is the font download page, and only when you explicitly select **Download Font**.
-
----
-
-## Support and feedback
-
-Null is free to install and use, and is independently developed and maintained.
-
-If you find it useful:
-
-- **Star the repository** to help others discover Null.
-- **Leave a review** on the extension Marketplace.
-- **Share it** with developers who appreciate a focused workspace.
-
-Found a bug or have a suggestion?
-
-[Open an issue](https://github.com/Akhil-Nagpal/Null/issues).
 
 ---
 
