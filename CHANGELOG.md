@@ -2,9 +2,10 @@
 
 All notable changes to Null are documented in this file.
 
-## [1.0.0] - 2026-12-25
+## [1.0.2] - 2027-01-01
 
-First release.
+- Refreshed README with install, star and sponsor buttons.
+- Reorganized theme previews.
 
 ### Added
 
